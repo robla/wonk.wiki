@@ -1,1 +1,1 @@
-Welcome to the wonk wiki!
+This is for Rob Lanphier's political writing.  See http://blog.robla.net for some old stuff, and http://www.dailykos.com/blog/robla for some slightly newer stuff.
