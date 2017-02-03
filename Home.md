@@ -1,4 +1,11 @@
-This is for Rob Lanphier's political writing.  See http://blog.robla.net for some old stuff, and http://www.dailykos.com/blog/robla for some slightly newer stuff.
+This is for Rob Lanphier's political writing.  
+
+* https://github.com/robla/wonk/wiki/no-calexit
+
+See also:
+* https://medium.com/@robla/ - recent as of early 2017
+* http://www.dailykos.com/blog/robla - also recent as of early 2017
+* http://blog.robla.net for some old stuff
 
 File bugs on anything I wrote on the issues page: https://github.com/robla/wonk/issues
 
