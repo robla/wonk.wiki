@@ -1,6 +1,6 @@
 This is for Rob Lanphier's political writing.  
 
-* https://github.com/robla/wonk/wiki/no-calexit
+* [no-calexit](https://github.com/robla/wonk/wiki/no-calexit)
 
 See also:
 * https://medium.com/@robla/ - recent as of early 2017
