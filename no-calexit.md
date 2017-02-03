@@ -1,3 +1,5 @@
+<< [Home](https://github.com/robla/wonk/wiki)
+
 Salient points
 * Stronger together, let's not run away from our problems
 * Shouldn't abandon east coast
