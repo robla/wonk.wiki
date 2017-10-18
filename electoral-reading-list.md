@@ -19,15 +19,15 @@ This is a well-deserved potshot at those of us wonk-o-nerds who know what Arrow'
 [2]: http://www.explainxkcd.com/wiki/index.php/1844:_Voting_Systems
 
 ### 3. My 1996 and 2002 articles
-3. A 1996 article I wrote for The Perl Journal, where I talk about Duverger's Law
-4. A 2002 article I wrote for Kuro5hin
+#### A 1996 article I wrote for The Perl Journal, where I talk about Duverger's Law
 Here's an unofficial reprint an article I wrote for The Perl Journal in 1996 explaining Duverger's Law, with some dead links in it. The material (unfortunately) highlights current day problems: https://www.foo.be/docs/tpj/issues/vol1_3/tpj0103-0002.html
 
+#### 2002 article - "Campaign Finance Reform: A Red Herring" - Kuro5hin
 A more recent article I wrote in 2002 for the now defunct website Kuro5hin (in some ways the reddit of its day; Daily Kos started off using Kuro5hin's software).  I got a lot of upvotes and had a really robust conversation thread https://web.archive.org/web/20030812091133/http://www.kuro5hin.org:80/story/2002/2/17/23347/8051
 
-### 4.  2017 article about Kaepernick and Duverger's Law
+### 4. Michael Baumann in The Ringer about Kaepernick and Duverger's Law (2017)
 
-A much more contemporary article published a couple of weeks ago about the NFL/Kaepernick fury, and how it relates to Duverger's Law(!) - https://www.theringer.com/nfl/2017/9/26/16365282/protest-debate-colin-kaepernick-alejandro-villanueva-police-brutality
+A much more contemporary article published a couple of weeks ago by Michael Baumann about the NFL/Kaepernick fury, and how it relates to Duverger's Law - https://www.theringer.com/nfl/2017/9/26/16365282/protest-debate-colin-kaepernick-alejandro-villanueva-police-brutality
 > The Ringer
 > Only One Side of the NFL Protest Debate Is Worth Listening To
 > When Colin Kaepernick first sat down during the national anthem, he was protesting a specific kind of injustice. Everything else is just noise.
