@@ -1,6 +1,7 @@
 This is for Rob Lanphier's political writing.  
 
 * [no-calexit](https://github.com/robla/wonk/wiki/no-calexit)
+* [electoral-reading-list](https://github.com/robla/wonk/wiki/electoral-reading-list)
 
 See also:
 * https://medium.com/@robla/ - recent as of early 2017
